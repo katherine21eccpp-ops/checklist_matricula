@@ -1,0 +1,161 @@
+<style>
+    .moodle-checklist {
+        max-width: 550px;
+        margin: 20px auto;
+        background: #ffffff;
+        border-radius: 15px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        overflow: hidden;
+        border: 1px solid #ddd;
+        font-family: 'Segoe UI', Arial, sans-serif;
+    }
+
+    .header-banner {
+        background: linear-gradient(135deg, #a61d21 0%, #7d1518 100%);
+        padding: 15px;
+        text-align: center;
+        border-bottom: 4px solid #d4af37;
+    }
+
+    .header-banner h2 {
+        color: #fff;
+        margin: 0;
+        font-size: 1.1rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .list-body {
+        padding: 15px;
+        background-color: #fcfcfc;
+    }
+
+    .step-header {
+        display: flex;
+        align-items: center;
+        margin: 15px 0 10px 0;
+        padding-bottom: 5px;
+        border-bottom: 1px solid #eee;
+    }
+
+    .step-icon {
+        font-size: 1.3rem;
+        margin-right: 10px;
+    }
+
+    .step-title {
+        font-weight: bold;
+        color: #333;
+        font-size: 0.95rem;
+    }
+
+    .check-item {
+        display: flex;
+        align-items: center;
+        padding: 8px 12px;
+        margin-bottom: 5px;
+        background: #fff;
+        border-radius: 6px;
+        border: 1px solid #f0f0f0;
+        transition: 0.2s;
+    }
+
+    .check-item:hover {
+        border-color: #d4af37;
+        background-color: #fffdf5;
+    }
+
+    .check-item input[type="checkbox"] {
+        width: 18px;
+        height: 18px;
+        margin-right: 12px;
+        cursor: pointer;
+        accent-color: #a61d21;
+    }
+
+    .check-text {
+        font-size: 0.88rem;
+        color: #444;
+    }
+
+    .sub-step {
+        margin-left: 20px;
+        border-left: 2px dashed #d4af37;
+        padding-left: 15px;
+    }
+
+    .footer-note {
+        font-size: 0.75rem;
+        color: #888;
+        text-align: center;
+        margin-top: 15px;
+        font-style: italic;
+    }
+</style>
+
+<div class="moodle-checklist">
+    <div class="header-banner">
+        <h2>✅ Verificación de Matrícula - Tipo C</h2>
+    </div>
+
+    <div class="list-body">
+        
+        <div class="step-header">
+            <span class="step-icon">👤</span>
+            <span class="step-title">1. Gestión de Ingreso</span>
+        </div>
+        <label class="check-item">
+            <input type="checkbox">
+            <span class="check-text">Recepción de datos / Preinscripción</span>
+        </label>
+
+        <div class="step-header">
+            <span class="step-icon">📂</span>
+            <span class="step-title">2. Documentos (Carpeta Colgante)</span>
+        </div>
+        <div class="sub-step">
+            <label class="check-item">
+                <input type="checkbox">
+                <span class="check-text">3 Copias Cédula / Votación (Color)</span>
+            </label>
+            <label class="check-item">
+                <input type="checkbox">
+                <span class="check-text">Tipo de Sangre (Cruz Roja)</span>
+            </label>
+            <label class="check-item">
+                <input type="checkbox">
+                <span class="check-text">3 Fotos tamaño carnet (Actualizadas)</span>
+            </label>
+            <label class="check-item">
+                <input type="checkbox">
+                <span class="check-text">Título / Acta / Promociones</span>
+            </label>
+            <label class="check-item">
+                <input type="checkbox">
+                <span class="check-text">Correo electrónico y Teléfonos</span>
+            </label>
+        </div>
+
+        <div class="step-header">
+            <span class="step-icon">🩺</span>
+            <span class="step-title">3. Pagos y Evaluaciones</span>
+        </div>
+        <label class="check-item">
+            <input type="checkbox">
+            <span class="check-text">Pago y Aprobación: Examen Médico, Psicológico y Psicosensométrico</span>
+        </label>
+
+        <div class="step-header">
+            <span class="step-icon">✍️</span>
+            <span class="step-title">4. Legalización</span>
+        </div>
+        <label class="check-item" style="border-left: 4px solid #a61d21;">
+            <input type="checkbox">
+            <span class="check-text"><strong>Matrícula asentada en el sistema</strong></span>
+        </label>
+
+        <div class="footer-note">
+            Uso exclusivo para personal administrativo
+        </div>
+    </div>
+</div>
